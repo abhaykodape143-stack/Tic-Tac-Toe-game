@@ -13,7 +13,7 @@ A simple Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 - DOM Manipulation
 - Event Listeners
 - Arrays and Loops
-- JavaScript Game Logic
+- JavaScript Game Logic  
 
 This project was built as part of my JavaScript learning journey.
 A browser-based Tic-Tac-Toe game developed with HTML, CSS, and JavaScript, featuring turn-based gameplay, winner detection, and game reset functionality.
