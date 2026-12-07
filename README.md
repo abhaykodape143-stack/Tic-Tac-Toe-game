@@ -10,7 +10,7 @@ A simple Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 - Background video
  
 ## What I Learned  
-- DOM Manipulation
+- DOM Manipulation 
 - Event Listeners
 - Arrays and Loops
 - JavaScript Game Logic   
