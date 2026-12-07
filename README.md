@@ -8,7 +8,7 @@ A simple Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 - Reset Game button 
 - New Game button 
 - Background video
-
+ 
 ## What I Learned  
 - DOM Manipulation
 - Event Listeners
