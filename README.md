@@ -4,7 +4,7 @@ A simple Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 
 ## Features
 - Two-player gameplay
-- Winner detection
+- Winner detection 
 - Reset Game button 
 - New Game button 
 - Background video
